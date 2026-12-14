@@ -135,13 +135,13 @@ Describe "Kindergarten garden test cases" {
         }
     }
 
-    Context "full garden with custom childen, each has two different plants" {
+    Context "full garden with custom children, each has two different plants" {
         BeforeAll {
             $children = @('Xavier', 'Jack', 'Nicholas', 'Alex', 'Victoria', 'Cupid', 'Barney', 'Emily', 'Peter', 'Washington', 'Talia', 'Ruby')
             $diagram  = "VVCCRRGGCCGGCCVVRRVVGGCC`nCCVVGGCCVVRRVVGGCCRRCCRR"
             $global:garden = [Garden]::new($diagram, $children)
         }
-        It "<Child> get <Plants>" -TestCases @(
+        It "<Child> gets <Plants>" -TestCases @(
             @{ Child = "Alex"       ; Plants = @('Violets', 'Violets', 'Clover', 'Clover') }
             @{ Child = "Barney"     ; Plants = @('Clover', 'Clover', 'Violets', 'Violets') }
             @{ Child = "Cupid"      ; Plants = @('Radishes', 'Radishes', 'Grass', 'Grass') }
