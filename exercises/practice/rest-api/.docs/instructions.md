@@ -26,6 +26,8 @@ Your task is to implement a simple [RESTful API][restful-wikipedia] that receive
 }
 ```
 
+For the example above, Adam is owed `9.25` (`6.5 + 2.75`) and owes `25.5` (`12.0 + 4.0 + 9.5`), so `balance` is `-16.25` (`9.25 - 25.5`).
+
 ### Methods
 
 | Description              | HTTP Method | URL    | Payload Format                                                            | Response w/o Payload                   | Response w/ Payload                                                             |
