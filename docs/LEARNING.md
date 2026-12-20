@@ -34,7 +34,7 @@ Get-Verb
 
 ## More Topics
 
-[https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/][powershell.core]
+[https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/][powershell.core]
 
 [powershell.core]: https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/
 [learning section]: https://learn.microsoft.com/en-us/powershell/scripting/learn/more-powershell-learning
