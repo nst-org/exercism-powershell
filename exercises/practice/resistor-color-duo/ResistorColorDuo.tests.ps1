@@ -3,7 +3,7 @@ BeforeAll {
 }
 
 Describe "Test Get-ColorCodeValue" {
-    It "Brown and blac" {
+    It "Brown and black" {
         $got = Get-ColorCodeValue -Colors @("brown", "black")
         $want = 10
 
