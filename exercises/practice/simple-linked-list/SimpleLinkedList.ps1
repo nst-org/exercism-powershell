@@ -8,7 +8,7 @@
         - Data, contain the value of the node
         - Next, contain the reference to the next linked Node
     
-    LinkedList's constrcutor should be able to accept : zero value, one single value, and an array of values to create the linked list.
+    The LinkedList constructor should accept no arguments, a single value, or an array of values.
     LinkedList should have these methods:
         - Size: returns how many elements in the list
         - Head: returns the current Node that is currently the head of the list.
