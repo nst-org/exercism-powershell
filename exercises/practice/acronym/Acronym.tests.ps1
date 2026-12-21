@@ -1,5 +1,5 @@
 BeforeAll {
-    . ".\Acronym.ps1"
+    . "./Acronym.ps1"
 }
 
 Describe "AcronymTests" {
