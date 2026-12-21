@@ -1,3 +1,5 @@
+# Pester tests for Invoke-Encode and Invoke-Decode in AtbashCipher.ps1.
+# Run `Invoke-Pester` from this directory (`exercises/practice/atbash-cipher/`) to check your solution.
 BeforeAll {
     . "./AtbashCipher.ps1"
 }
