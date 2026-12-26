@@ -20,6 +20,11 @@ Function Invoke-Encode() {
     .EXAMPLE
     Invoke-Encode -Plaintext "test" -Keys @{a = 5; b = 7}
     Returns: "ybty"
+
+    .EXAMPLE
+    Invoke-Encode -Plaintext "Testing,1 2 3, testing." -Keys @{a = 3; b = 4}
+    Returns: "jqgjc rw123 jqgjc rw"
+    Spaces and punctuation are removed, digits are kept as-is, and output is grouped in blocks of 5 characters.
     #>
     [CmdletBinding()]
     Param(
